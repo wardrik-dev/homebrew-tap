@@ -7,9 +7,11 @@ brew install wardrik-dev/tap/wardrik
 wardrik init
 ```
 
-Run the daemon in the background, and start it again at login:
+`wardrik init` asks for a model and its key, and starts the daemon. To run the daemon as a service
+that starts again at login, stop it and start the service:
 
 ```sh
+wardrik stop
 brew services start wardrik
 ```
 
