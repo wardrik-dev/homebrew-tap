@@ -1,12 +1,12 @@
 class Wardrik < Formula
   desc "Open-source server for running agents, with approvals and budgets"
   homepage "https://wardrik.tech"
-  version "0.1.41"
+  version "0.1.42"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/wardrik-dev/wardrik/releases/download/wardrik_daemon-v0.1.41/wardrik-0.1.41-macos-aarch64.tar.gz"
-    sha256 "cb0ed89bf52723431cd117031a08e08aaca59e252a48fd99c43d1f95fc7264a6"
+    url "https://github.com/wardrik-dev/wardrik/releases/download/wardrik_daemon-v0.1.42/wardrik-0.1.42-macos-aarch64.tar.gz"
+    sha256 "f7f99c2c36b8734e18cdfb519a08ef5a296d2e7694a640d39da85d51a6b96b45"
 
     depends_on arch: :arm64
     depends_on macos: :sequoia
@@ -14,12 +14,12 @@ class Wardrik < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/wardrik-dev/wardrik/releases/download/wardrik_daemon-v0.1.41/wardrik-0.1.41-linux-aarch64.tar.gz"
-      sha256 "e9bef92dec46376a78f107dd6196a68fec9060c539f5342a92ad9f6ed5b7cbb0"
+      url "https://github.com/wardrik-dev/wardrik/releases/download/wardrik_daemon-v0.1.42/wardrik-0.1.42-linux-aarch64.tar.gz"
+      sha256 "e480478c1d1c905e4350d1ca478579a3c0f3113db1a214529ca12d5223c3540d"
     end
     on_intel do
-      url "https://github.com/wardrik-dev/wardrik/releases/download/wardrik_daemon-v0.1.41/wardrik-0.1.41-linux-x86_64.tar.gz"
-      sha256 "01fcd5faaa7d5306f0280b73f5cfb7681d229904f0491007d96023066e011734"
+      url "https://github.com/wardrik-dev/wardrik/releases/download/wardrik_daemon-v0.1.42/wardrik-0.1.42-linux-x86_64.tar.gz"
+      sha256 "ebda74d62a513769a0d6d8ea2ad6b5c22aa0b931f379a8d026f7528490539bb6"
     end
   end
 
